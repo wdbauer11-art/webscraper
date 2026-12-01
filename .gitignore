@@ -1,0 +1,11 @@
+# Python-Umgebung und Caches
+.venv/
+__pycache__/
+*.pyc
+
+# Gesammelte Daten (Archiv, Berichte, Exporte, Alarm-Log) – werden lokal erzeugt
+daten/
+
+# Ausgaben des Bücher-Scrapers
+ergebnisse.csv
+ergebnisse.json
